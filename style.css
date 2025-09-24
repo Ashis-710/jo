@@ -1,0 +1,267 @@
+/* --- General Styles --- */
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Header & Navigation --- */
+.main-header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #eaeaea;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.main-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: 700;
+    text-decoration: none;
+    color: #333;
+    letter-spacing: 2px;
+}
+
+.main-nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.main-nav a:hover {
+    color: #000;
+}
+
+/* --- Header Actions --- */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header-actions span {
+    font-size: 1.5em;
+    cursor: pointer;
+}
+
+.header-actions .btn-secondary {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 0.9em;
+    white-space: nowrap; /* Prevents button text from wrapping */
+}
+
+
+/* --- Hero Section --- */
+.hero-section {
+    background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1593902384168-3d7b0559678c?q=80&w=2070');
+    height: 60vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+}
+
+.hero-content h1 {
+    font-size: 3.5em;
+    margin-bottom: 0.2em;
+}
+
+.hero-content p {
+    font-size: 1.2em;
+    margin-bottom: 1.5em;
+}
+
+.btn-primary {
+    background-color: #fff;
+    color: #333;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #f1f1f1;
+    transform: translateY(-2px);
+}
+
+/* --- Pathways Section --- */
+.pathways {
+    padding: 40px 0;
+    background-color: #f9f9f9;
+}
+
+.pathways .container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.pathway-card {
+    background-color: #fff;
+    border: 1px solid #eaeaea;
+    border-radius: 8px;
+    padding: 30px;
+    text-align: center;
+    width: 40%;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.pathway-card h3 {
+    font-size: 1.8em;
+    margin-top: 0;
+}
+
+/* --- Featured Products Section --- */
+.featured-products {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.featured-products h2 {
+    font-size: 2.5em;
+    margin-bottom: 40px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.product-card {
+    background-color: #f9f9f9;
+    border: 1px solid #eaeaea;
+    border-radius: 8px;
+    padding: 20px;
+    transition: box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+    max-width: 100%;
+    border-radius: 5px;
+}
+
+.product-card h3 {
+    margin: 15px 0 5px;
+    font-size: 1.2em;
+}
+
+.price {
+    font-size: 1.1em;
+    font-weight: 700;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.btn-secondary {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background-color: #555;
+}
+
+/* --- Testimonials Section --- */
+.testimonials {
+    background-color: #ffffff;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.testimonials h2 {
+    font-size: 2.5em;
+    margin-bottom: 40px;
+}
+
+.testimonial-card {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 1.2em;
+    font-style: italic;
+    color: #555;
+}
+
+.testimonial-card span {
+    display: block;
+    margin-top: 20px;
+    font-style: normal;
+    font-weight: 700;
+    color: #333;
+}
+
+
+/* --- Footer --- */
+.main-footer {
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+.main-footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-links a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 992px) {
+    .main-nav { display: none; } /* Hides nav for simplicity on smaller screens */
+    .product-grid { grid-template-columns: 1fr 1fr; }
+    .hero-content h1 { font-size: 2.5em; }
+    .pathways .container { flex-direction: column; align-items: center; }
+    .pathway-card { width: 80%; }
+}
+
+@media (max-width: 480px) {
+    .product-grid { grid-template-columns: 1fr; }
+    .header-actions .btn-secondary { display: none; } /* Hides wholesale button on very small screens */
+}
